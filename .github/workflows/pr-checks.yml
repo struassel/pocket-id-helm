@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Lint
-        run: helm lint
+        run: helm lint .
       - name: Run helm-docs
         uses: losisin/helm-docs-github-action@v2
         with:
